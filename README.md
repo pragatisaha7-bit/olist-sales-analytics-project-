@@ -2,7 +2,7 @@
 
 An end-to-end Business Intelligence project that turns the **Olist Brazilian E-Commerce Public Dataset** into sales, customer, payment and delivery insights using PostgreSQL, Power Query and Power BI.
 
-**Author:** Subhendu Tewary | **Roll No.:** SU24BCA221
+**Author:** Pragati Saha | **Roll No.:** SU24BCA142
 
 ## Objectives
 - Store and organise source tables in PostgreSQL
